@@ -1,5 +1,9 @@
 # Cerno
 
+> [!NOTE]
+> Cerno gets no more updates. The packages stay on npm, and the code stays under Apache 2.0.
+> The hosted API still runs, but please don't start anything new on it.
+
 **The last line between AI agents and your users.**
 
 [![npm](https://img.shields.io/npm/v/@cernosh/react?color=0ea5e9&label=%40cernosh%2Freact)](https://www.npmjs.com/package/@cernosh/react)
